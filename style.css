@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    place-content: center;
+    background: rgba(147, 133, 137, 0.623);
+}
+.container h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+    gap: 8px;
+    font-size: 1.6em;
+    font-weight: 700;
+    margin-bottom: 12px;
+    background: orange;
+    background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+}
+
+.container {
+    width: 400px;
+    padding: 20px 30px;
+    background: #ffffffec;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2em;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s ease-in-out;
+}
+
+.container .input-field {
+    width: 100%;
+    border: 2px solid orange;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    background: #fafafa;
+    transition: 0.3s;
+}
+.container .input-field input {
+    flex: 1;
+    font-size: 1em;
+    outline: none;
+    border: none;
+    background: transparent;
+    color: #333;
+    padding-left: 14px;
+}
+
+.container .input-field button {
+    padding: 15px ;
+    width: 90px;
+    background: orange;
+    color: #fff;
+    border: none;
+    outline: none;
+    font-weight: 550;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all ease 0.3s;
+    border-left: 1px solid orange;
+}
+
+.container .input-field button:hover {
+    background: orange;
+}
+
+.container .row-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container .row-container .field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.container .row-container label {
+    font-size: 0.9em;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: orange;
+    background-clip: text;
+    background-clip: text;
+    color: transparent;
+    transition: all ease-in 0.2s;
+}
+.container .row-container label:hover{
+    transform: scale(1.2);
+}
+
+.container .row-container p {
+    font-size: 0.85em;
+    font-weight: 500;
+    color: #444;
+}
+
+.container .footer-container {
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95em;
+    font-weight: 650;
+    background: orange;
+    background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.container .footer-container:hover{
+    transform: scale(1.12);
+}
+.loader-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.15);
+}
+.loader-container .box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8em;
+  background: #fff;
+  padding: 15px 25px;
+  border-radius:8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+.loader-container .circle {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 5px solid #e0e0e0;
+  border-top: 5px solid orange;
+  animation: rotateAnim 0.9s linear infinite;
+}
+
+@keyframes rotateAnim {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.loader-container  .box p {
+  font-size: 1em;
+  color: orange;
+  font-weight: 600;
+  margin: 0;
+}
